@@ -11,11 +11,23 @@ Built with an **editorial alpine luxury aesthetic**, SherpaDesk showcases modern
 
 ---
 
-## 📸 Platform Preview
+## 📸 Platform Gallery
 
+### 🏔️ Expedition Portal & Real-Time Telemetry
 ![SherpaDesk Portal Preview](screenshots/preview.png)
+*The main landing page featuring live high-altitude weather tickers and instant quick-reservation widgets.*
 
-*Featuring real-time high-altitude telemetry tickers, authentic IFMGA Sherpa guide profiles, and instant TIMS permit checkpoint generation.*
+### 🧭 Himalayan Trail Directory
+![Himalayan Trail Directory](screenshots/routes.png)
+*Interactive route directory displaying Everest Base Camp, Annapurna Circuit, and Manaslu with elevation profiles.*
+
+### 🛡️ IFMGA Certified Sherpa Guide Registry
+![Sherpa Guide Registry](screenshots/guides.png)
+*Verified profiles of real Himalayan climbing legends with government license counters and language fluency tags.*
+
+### ⚡ TIMS Permit Checkpoint Dashboard
+![TIMS Checkpoint Dashboard](screenshots/dashboard.png)
+*Climber checkpoint portal managing active reservations with one-click official TIMS Permit Card and fiscal invoice PDF generation.*
 
 ---
 
